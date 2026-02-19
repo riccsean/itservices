@@ -1,0 +1,42 @@
+[
+  {
+    "id": "TICKET-001",
+    "description": "Password reset — single user locked out",
+    "text": "Hi, I've been locked out of my account after too many failed login attempts. I need my password reset so I can get back to work. My username is jdoe@company.com. This happened about 30 minutes ago."
+  },
+  {
+    "id": "TICKET-002",
+    "description": "Phishing email — potential security incident",
+    "text": "I received a suspicious email from what looks like our CEO asking me to urgently wire $50,000 to a new vendor. The email address looks slightly different from the real one. I did NOT click any links but wanted to report this immediately. Several other people on my team got the same email."
+  },
+  {
+    "id": "TICKET-003",
+    "description": "VPN connectivity issues",
+    "text": "I'm working from home and my VPN keeps disconnecting every 10-15 minutes. I've tried restarting the VPN client and my laptop but it keeps happening. I need the VPN to access our internal tools. This started yesterday after the latest VPN client update."
+  },
+  {
+    "id": "TICKET-004",
+    "description": "New laptop request",
+    "text": "I'd like to request a new laptop. My current MacBook Pro is 5 years old and running very slowly. It takes several minutes to open applications. My manager has approved the request. No rush — my current laptop still works, just slowly."
+  },
+  {
+    "id": "TICKET-005",
+    "description": "Company-wide Outlook outage",
+    "text": "URGENT: Nobody in the entire company can access Outlook or send emails. This started at 9:00 AM and is affecting all departments. We have several client meetings today that require email communication. This is impacting revenue-critical operations."
+  },
+  {
+    "id": "TICKET-006",
+    "description": "New employee onboarding",
+    "text": "We have a new hire starting on Monday in the Engineering department. We need to set up their accounts (email, Slack, GitHub, Jira), provision a laptop, and get their badge access ready. Their manager is Sarah Chen. Start date is March 3rd."
+  },
+  {
+    "id": "TICKET-007",
+    "description": "How-to question about Teams",
+    "text": "Hi, I was wondering how I can record a Microsoft Teams meeting? I have a presentation next week and would like to share the recording with colleagues who can't attend. Is it possible to do this?"
+  },
+  {
+    "id": "TICKET-008",
+    "description": "Zoom room equipment malfunction",
+    "text": "The conference room on the 3rd floor (Room 302) has a broken projector. The Zoom Room system shows connected but nothing displays on the screen. We have an important client meeting in this room tomorrow morning."
+  }
+]
